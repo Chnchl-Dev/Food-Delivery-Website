@@ -1,0 +1,55 @@
+.header{
+    height:35vw;
+    width:100%;
+    margin:30px auto;
+    background: url('./food_header.png') no-repeat;
+    background-size: cover;
+    position: relative;
+}
+.header-contents{
+    position:absolute;
+    gap:1.5vw;
+    display: flex;
+    align-items: start;
+    flex-direction: column;
+    bottom:10%;
+    left:6vw;
+    max-width: 50%;
+    animation: fadeIn 3s;
+}
+.header-contents h2{
+    font-weight: 500;
+    color:white;
+    font-size:max(4.5vw,22px);
+}
+.header-contents p{
+    color:white;
+    font-size: 1vw;
+    font-weight: 500;
+}
+.header-contents button{
+    border-radius: 50px;
+    color:rgb(78, 77, 77);
+    background-color: white;
+    font-weight: 500;
+    font-size: max(1vw,13px);
+    border:none;
+    padding:1.3vw 2.5vw;
+    
+}
+@media (max-width:750px){
+    .header-contents{
+        max-width: 45%;
+    }
+}
+@media (max-width:750px){
+    .header-contents{
+        max-width: 65px;
+    }
+    .header-contents p{
+        display: none;
+    }
+    .header-contents button{
+        padding: 2vw 4vw;
+    }
+}

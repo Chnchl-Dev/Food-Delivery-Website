@@ -1,0 +1,26 @@
+.app-down{
+    margin: auto;
+    text-align: center;
+    gap:30px;
+    margin-top: 100px;
+    font-weight: 500;
+}
+.app-down p{
+    font-weight: 500;
+    font-size: max(2vw,50px);
+}
+.app-down-platforms{
+    display: flex;
+    justify-content: center;
+    gap:30px;
+    margin-top: 40px;
+}
+.app-down-platforms img{
+    width:max(16vw,20px);
+    transition: 0.5s;
+    cursor: pointer;
+}
+.app-down-platforms img:hover{
+    transform: scale(1.05);
+
+}

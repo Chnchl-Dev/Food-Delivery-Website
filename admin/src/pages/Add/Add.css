@@ -1,0 +1,31 @@
+.add{
+    margin-top: max(10vh,50px);
+    margin-left: 70px;
+    gap:20px;
+    width: 70%;
+    color: #6d6d6d;
+    font-size: 16px;
+}
+.add-img-upload img{
+    width:140px;
+}
+.add-pro-name,.pro-desc{
+    width:max(40%,280px);
+}
+.add-pro-name input,.pro-desc textarea{
+    padding: 8px;
+}
+.add-category select,.price input{
+    padding: 8px;
+    width: 10%;
+}
+.btn{
+    padding: 10px;
+    background-color: black;
+    color: white;
+    cursor: pointer;
+    width: 10%;
+    border-radius: 5px;
+    margin-top: 20px;
+    border: none;
+}
