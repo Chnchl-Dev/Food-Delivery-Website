@@ -9,7 +9,7 @@ const StoreContextProvider=(props)=>{
     const [token,setToken] = useState("");
     const [food_list,setFoodList] = useState([]);
 
-    const url = "http://localhost:4000";
+    const url =  "https://food-delivery-backend-bam7.onrender.com";
 
     const addToCart = async (itemId)=>{
         if(!cartItems[itemId]){
