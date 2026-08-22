@@ -2,7 +2,7 @@
     height:35vw;
     width:100%;
     margin:30px auto;
-    background: url('./food_header.png') no-repeat;
+    background: url('../../assets/food_header.png') no-repeat;
     background-size: cover;
     position: relative;
 }
