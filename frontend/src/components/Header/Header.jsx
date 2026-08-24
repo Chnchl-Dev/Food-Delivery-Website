@@ -11,7 +11,7 @@ const Header = () => {
              we bring a wide variety of delicious dishes straight to your doorstep.
              Enjoy fresh ingredients, great taste, and fast delivery with every order.
              </p>
-             <button>View Menu</button>
+             ,<a href='#explore-menu'><button>View Menu</button></a>
         </div>
     </div>
   )
