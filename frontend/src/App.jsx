@@ -8,14 +8,19 @@ import LoginPopup from "./components/LoginPopup/LoginPopup";
 import PlaceOrder from "./pages/PlaceOrder/PlaceOrder";
 import Verify from "./pages/Verify/Verify";
 import MyOrders from "./pages/MyOrders/MyOrders";
+import SearchPopup from "./components/SearchPopup/SearchPopup";
+
 const App = () => {
   const [showLogin, setShowLogin] = useState(false);
+  const [showSearch,setShowSearch] =  useState(false);
 
   return (
     <>
+      
       {showLogin ? <LoginPopup setShowLogin={setShowLogin} /> : <></>}
+      {showSearch && (<SearchPopup setShowSearch={setShowSearch}/>)}
       <div className="app">
-        <Navbar setShowLogin={setShowLogin} />
+        <Navbar setShowLogin={setShowLogin} setShowSearch={setShowSearch}/>
         <Routes>
           <Route path="/" element={<Home />} />
           <Route path="/cart" element={<Cart />} />

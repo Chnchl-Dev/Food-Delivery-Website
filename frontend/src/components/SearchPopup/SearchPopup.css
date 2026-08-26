@@ -1,0 +1,82 @@
+.search-popup{
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+    display: flex;
+    background-color: rgba(0,0,0,0.65);
+    justify-content: center; 
+}
+.search-popup-container{
+    width: 600px;
+    height: fit-content;
+    background-color: white;
+    border-radius: 10px;
+    padding: 4px;
+    box-sizing: border-box;
+}
+.search-popup-container.expanded{
+    height: fit-content;
+    min-height:0;
+}
+.search-title h3{
+    color: #858585;
+    padding: 4px;
+    font-weight: 500;
+}
+
+.search-box{
+    display: flex;
+    justify-content: space-between;
+    position: relative;
+    width: 90%;
+}
+.search-box input{
+    width: 100%;
+    border-radius: 10px;
+    border-color: #858585;
+    padding: 8px 10px;
+    font-size: 15px;
+    outline: none;
+    border: 1px solid #858585;
+}
+.search-icon{
+    position: absolute;
+    right: 35px;
+    top:95%;
+    cursor: pointer;
+    transform: translateY(-100%);
+}
+.search-results{
+    height: auto;
+}
+.cross{
+    position: absolute;
+    cursor: pointer;
+    right:-35px;
+    top:50%;
+    display: flex;
+    transform: translateY(-50%);
+}
+.cross img{
+    width: 23px;
+    height: 23px;
+}
+.cross:hover{
+    opacity: 0.6;
+}
+.search-result-item img{
+   width:50px;
+   height: 50px;
+   border-radius: 5px;
+   object-fit: cover;
+   cursor: pointer;
+}
+.search-result-item{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+.food-detail{
+    cursor: pointer;
+}

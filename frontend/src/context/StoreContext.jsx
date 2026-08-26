@@ -8,6 +8,7 @@ const StoreContextProvider=(props)=>{
     const [cartItems,setCartItems]=useState({});
     const [token,setToken] = useState("");
     const [food_list,setFoodList] = useState([]);
+    const [selectedFood,setSelectedFood] = useState(null);
 
     const url =  "https://food-delivery-backend-bam7.onrender.com";
 
@@ -70,7 +71,9 @@ const StoreContextProvider=(props)=>{
         getTotalCartAmount,
         url,
         token,
-        setToken
+        setToken,
+        selectedFood,
+        setSelectedFood
 
     }
 
