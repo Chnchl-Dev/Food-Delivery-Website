@@ -30,9 +30,10 @@ const Cart = () => {
                   <p>${item.price}</p>
                   <p>{cartItems[item._id]}</p>
                   <p>${item.price * cartItems[item._id]}</p>
-                  <p onClick={() => removeFromCart(item._id)} className="cross">
-                    X
-                  </p>
+                  <button onClick={()=>removeFromCart(item._id)} style={{
+                    backgroundColor:"black",color:"white",border:"none",width:"30px",
+                    height:"30px",cursor:"pointer",fontSize:"20px"
+                  }}>X</button>
                 </div>
                 <hr />
               </div>
